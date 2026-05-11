@@ -29,5 +29,4 @@ python src/predict.py --webcam
 
 ## Results
 The model achieved strong classification accuracy on the FER-2013 dataset. See the full evaluation in the notebooks/ folder.
---- End of README ---
 
