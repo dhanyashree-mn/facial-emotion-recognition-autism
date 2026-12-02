@@ -1,32 +1,29 @@
 # Facial Emotion Recognition for Autism Support
-### Machine Learning Project using CNN and Computer Vision
+### Machine Learning Project using CNN and Computer Vision (completed 2023)
 
 ## Overview
-A deep learning model for real-time facial emotion classification, designed to assist individuals with Autism Spectrum Disorder (ASD) in social interaction by providing automated emotion recognition.
+A convolutional neural network (CNN) that classifies facial emotions, designed to support people with Autism Spectrum Disorder (ASD) in social interaction by recognising emotions automatically.
 
 ## Key Features
-- Real-time facial emotion detection using webcam input
-- CNN-based deep learning architecture
-- Classifies 7 core emotions: Happy, Sad, Angry, Surprised, Fearful, Disgusted, Neutral
-- Designed with ASD support use-case in mind
+- CNN-based deep learning model built in TensorFlow/Keras
+- Classifies 7 emotions: happy, sad, angry, surprised, fearful, disgusted, neutral
+- Real-time emotion detection from webcam input using OpenCV
+- Trained on the FER-2013 dataset
 
 ## Technologies Used
 `Python` `TensorFlow` `Keras` `OpenCV` `CNN` `Computer Vision` `NumPy` `Matplotlib`
 
 ## Model Architecture
-- Input: 48x48 grayscale face images
+- Input: 48×48 greyscale face images
 - Convolutional layers with ReLU activation
-- MaxPooling and Dropout layers for regularisation
-- Fully connected output layer (7 classes, Softmax)
+- Max-pooling and dropout layers for regularisation
+- Fully connected output layer with 7 classes (softmax)
 
-## How to Run
-```bash
-git clone https://github.com/yourusername/facial-emotion-recognition
-cd facial-emotion-recognition
-pip install -r requirements.txt
-python src/predict.py --webcam
-```
+## Evaluation
+The model was evaluated using cross-validation, and hyperparameter tuning was used to improve its performance.
 
-## Results
-The model achieved strong classification accuracy on the FER-2013 dataset. See the full evaluation in the notebooks/ folder.
+## About this repository
+This repository is a summary of the project. The code and notebooks are not published here at present.
 
+## Author
+Dhanyashree Madappa Nethravathi — [LinkedIn](https://linkedin.com/in/dhanyashree-mn-4aba94340)
